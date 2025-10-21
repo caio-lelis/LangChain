@@ -1,0 +1,10 @@
+openai==1.86.0
+langchain==0.3.25
+langchain-openai==0.3.22
+langgraph==0.4.8
+langchain-community==0.3.25
+langchain-groq==0.1.6
+
+faiss-cpu==1.11.0
+langchain-core==0.1.1
+pypdf==5.6.0
