@@ -2,8 +2,7 @@
 módulo langchain_groq para criar um roteiro de viagem personalizado
 """
                        #.env
-from groq import Groq  #OPENAI_API_KEY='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'
-
+from groq import Groq 
 from langchain_groq import ChatGroq
 from langchain.prompts import PromptTemplate
 from langchain_core.output_parsers import StrOutputParser , JsonOutputParser
