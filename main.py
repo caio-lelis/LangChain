@@ -16,7 +16,7 @@ import os
 load_dotenv()
 # set_debug(True) # -> Ativa o modo de depuração para mais informações durante a execução
 
-api_key = os.getenv("OPENAI_API_KEY")
+api_key = os.getenv("GROQ_API_KEY")
 
 class Destino(BaseModel):
     cidade: str = Field("Cidade recomendada")

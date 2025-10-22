@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 load_dotenv()
 
-api_key = os.getenv("OPENAI_API_KEY")
+api_key = os.getenv("GROQ_API_KEY")
 
 modelo = ChatGroq(
     model_name="llama-3.3-70b-versatile",
