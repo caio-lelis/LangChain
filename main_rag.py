@@ -51,5 +51,5 @@ def responder(pergunta: str) -> str:
         "query": pergunta,
         "context": contexto
     })
-    
+
 print(responder("Como devo proceder caso tenha um item roubado durante minha viagem?"))

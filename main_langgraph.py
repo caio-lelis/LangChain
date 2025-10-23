@@ -1,7 +1,7 @@
 """
 módulo langchain_groq para criar um roteiro de viagem personalizado
 """
-                       #.env
+
 from groq import Groq 
 from langchain_groq import ChatGroq
 from langchain.prompts import ChatPromptTemplate
@@ -92,5 +92,5 @@ async def main():
         {"query": "Quero fazer uma viagem a praias brasileiras quentes. O que você recomenda?"},
     )
     print(resposta["resposta"])
-    
+
 asyncio.run(main())
